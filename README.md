@@ -198,6 +198,10 @@ against, so a Hermes-side change never silently turns the integration contract r
 must keep `pyproject.toml`, `plugin.yaml`, `CITATION.cff`, `CHANGELOG.md`, and the install tag
 above in sync; `test_release_metadata_is_consistent` enforces it.
 
+## Related projects
+
+For Muse Code subscriptions in Hermes Agent, see [hermes-muse-code](https://github.com/TheStreamCode/hermes-muse-code). For a Chutes-native terminal coding agent, see [Chutes Build](https://github.com/TheStreamCode/chutes-build).
+
 ## Support
 
 See [SUPPORT.md](SUPPORT.md), [Issues](https://github.com/TheStreamCode/hermes-chutes-provider/issues),

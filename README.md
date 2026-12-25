@@ -35,6 +35,11 @@ New-Item -ItemType Directory -Force (Split-Path -Parent $target)
 git clone --branch v0.1.7 --depth 1 https://github.com/TheStreamCode/hermes-chutes-provider.git $target
 ```
 
+#### Development checkout
+
+To test unreleased changes, clone `main` instead by omitting `--branch` and `--depth`. Treat that
+checkout as development code rather than a published release.
+
 ### Native Git and pip installs
 
 The eventual native command will be:
@@ -117,6 +122,16 @@ one learned from a different endpoint or credential. An explicit
 - Python 3.11 or newer; CI covers 3.11, 3.12, 3.13, and 3.14.
 - Network access to `https://llm.chutes.ai/v1` for inference and catalog discovery.
 
+### Project status
+
+| Area                   | Current status                                                                                                            |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Stable release         | [`v0.1.6`](https://github.com/TheStreamCode/hermes-chutes-provider/releases/tag/v0.1.6)                                   |
+| Supported installation | Manual directory install from the released tag                                                                            |
+| Native Hermes install  | Pending upstream standalone-plugin support in [Hermes PR #64277](https://github.com/NousResearch/hermes-agent/pull/64277) |
+| Python                 | 3.11 or newer                                                                                                             |
+| Distribution           | GitHub Releases only; not published to PyPI                                                                               |
+
 ## Configuration
 
 | Variable          | Required | Default                    | Purpose                                              |
@@ -185,12 +200,14 @@ above in sync; `test_release_metadata_is_consistent` enforces it.
 
 ## Related projects
 
+For Muse Code subscriptions in Hermes Agent, see [hermes-muse-code](https://github.com/TheStreamCode/hermes-muse-code). For a Chutes-native terminal coding agent, see [Chutes Build](https://github.com/TheStreamCode/chutes-build).
+
 ## Support
 
 See [SUPPORT.md](SUPPORT.md), [Issues](https://github.com/TheStreamCode/hermes-chutes-provider/issues),
-and GitHub Discussions. For Chutes platform documentation, see
-[Veightor/chutes-agent-toolkit](https://github.com/Veightor/chutes-agent-toolkit). Support for
-Hermes Agent itself belongs to the Hermes project, not to this plugin.
+and GitHub Discussions. For Chutes skills, setup recipes, model guidance, and platform
+documentation, see [Veightor/chutes-agent-toolkit](https://github.com/Veightor/chutes-agent-toolkit).
+Support for Hermes Agent itself belongs to the Hermes project, not to this plugin.
 
 ## Contributing
 

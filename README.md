@@ -124,21 +124,21 @@ one learned from a different endpoint or credential. An explicit
 
 ### Project status
 
-| Area | Current status |
-| --- | --- |
-| Stable release | [`v0.1.6`](https://github.com/TheStreamCode/hermes-chutes-provider/releases/tag/v0.1.6) |
-| Supported installation | Manual directory install from the released tag |
-| Native Hermes install | Pending upstream standalone-plugin support in [Hermes PR #64277](https://github.com/NousResearch/hermes-agent/pull/64277) |
-| Python | 3.11 or newer |
-| Distribution | GitHub Releases only; not published to PyPI |
+| Area                   | Current status                                                                                                            |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Stable release         | [`v0.1.6`](https://github.com/TheStreamCode/hermes-chutes-provider/releases/tag/v0.1.6)                                   |
+| Supported installation | Manual directory install from the released tag                                                                            |
+| Native Hermes install  | Pending upstream standalone-plugin support in [Hermes PR #64277](https://github.com/NousResearch/hermes-agent/pull/64277) |
+| Python                 | 3.11 or newer                                                                                                             |
+| Distribution           | GitHub Releases only; not published to PyPI                                                                               |
 
 ## Configuration
 
-| Variable | Required | Default | Purpose |
-| --- | --- | --- | --- |
-| `CHUTES_API_KEY` | yes | none | Bearer credential for inference and catalog requests |
-| `CHUTES_BASE_URL` | no | `https://llm.chutes.ai/v1` | Overrides the OpenAI-compatible endpoint |
-| `model.provider` | yes | none | Set to `chutes` in the Hermes configuration |
+| Variable          | Required | Default                    | Purpose                                              |
+| ----------------- | -------- | -------------------------- | ---------------------------------------------------- |
+| `CHUTES_API_KEY`  | yes      | none                       | Bearer credential for inference and catalog requests |
+| `CHUTES_BASE_URL` | no       | `https://llm.chutes.ai/v1` | Overrides the OpenAI-compatible endpoint             |
+| `model.provider`  | yes      | none                       | Set to `chutes` in the Hermes configuration          |
 
 The key belongs in the Hermes profile's ignored environment file. This repository never reads it
 from its own tree and never writes it anywhere.
@@ -220,7 +220,7 @@ the required CI checks.
 
 Project-owned code and documentation are licensed under the [MIT License](LICENSE). Third-party
 names, services, and trademarks remain the property of their respective owners; see
-[NOTICE](NOTICE).
+[NOTICE](NOTICE) and [TRADEMARKS.md](TRADEMARKS.md).
 
 ---
 

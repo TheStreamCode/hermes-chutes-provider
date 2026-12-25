@@ -117,16 +117,6 @@ one learned from a different endpoint or credential. An explicit
 - Python 3.11 or newer; CI covers 3.11, 3.12, 3.13, and 3.14.
 - Network access to `https://llm.chutes.ai/v1` for inference and catalog discovery.
 
-### Project status
-
-| Area                   | Current status                                                                                                            |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Stable release         | [`v0.1.6`](https://github.com/TheStreamCode/hermes-chutes-provider/releases/tag/v0.1.6)                                   |
-| Supported installation | Manual directory install from the released tag                                                                            |
-| Native Hermes install  | Pending upstream standalone-plugin support in [Hermes PR #64277](https://github.com/NousResearch/hermes-agent/pull/64277) |
-| Python                 | 3.11 or newer                                                                                                             |
-| Distribution           | GitHub Releases only; not published to PyPI                                                                               |
-
 ## Configuration
 
 | Variable          | Required | Default                    | Purpose                                              |
